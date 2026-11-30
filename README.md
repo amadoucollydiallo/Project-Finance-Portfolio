@@ -1,56 +1,42 @@
-# Corporate Financial Analysis
+# Project Finance Portfolio
 
-### Project 01 — Corporate Finance & Valuation
+### Project Finance · Structured Finance · Development Finance
 
-## 1. Project Overview
+## About
 
-This project analyses the financial performance, financial position and value of a company.
+This repository is a professional portfolio of financial analysis and financial modeling projects, focused on Project Finance, Structured Finance and Development Finance, with an emphasis on Senegal and Africa.
 
-The objective is to apply a structured corporate finance approach: from the analysis of financial statements to a Discounted Cash Flow (DCF) valuation.
+It is built progressively by a project accountant based in Dakar, Senegal, as part of a structured learning path toward Project and Infrastructure Finance.
 
-The project is designed as a practical portfolio exercise in Corporate Finance, Financial Modeling and Valuation.
+## Portfolio Projects
 
-## 2. Key Areas of Analysis
+| # | Project | Focus | Status |
+|---|---------|-------|--------|
+| 01 | [Corporate Financial Analysis](./01-corporate-financial-analysis/) | Financial statements, ratios, cash flow, DCF, WACC | In Progress |
+| 02 | Agricultural Investment Fund | Fund structuring, capital raising, risk and returns | Planned |
+| 03 | Structured Finance | SPV, debt tranching, cash waterfall, credit risk | Planned |
+| 04 | Senegal Sovereign Debt Analysis | Debt-to-GDP, maturity profile, refinancing risk, debt sustainability | Planned |
+| 05 | Infrastructure Financing — Solar Power Plant | CFADS, DSCR, LLCR, debt sizing, project and equity IRR | Planned |
+| 06 | Investment Committee Memorandum | Due diligence, risk assessment, investment recommendation | Planned |
 
-- **Financial Statements Analysis:** income statement, balance sheet and cash flow statement.
-- **Performance Indicators:** EBITDA, EBIT and Net Income.
-- **Profitability Ratios:** margins, Return on Equity (ROE) and Return on Assets (ROA).
-- **Liquidity Ratios:** current ratio and quick ratio.
-- **Working Capital:** working capital requirement and cash conversion.
-- **Debt and Leverage Analysis:** net debt, gearing and Net Debt / EBITDA.
-- **Cash Flow Analysis:** Operating Cash Flow and Free Cash Flow.
-- **Investment Analysis:** CAPEX.
-- **Value Creation:** Return on Invested Capital (ROIC).
-- **Valuation:** DCF valuation and Weighted Average Cost of Capital (WACC).
+## Core Skills
 
-## 3. Methodology
+- Financial statement analysis
+- Financial modeling in Excel
+- Valuation (DCF, WACC)
+- Project finance metrics (CFADS, DSCR, LLCR)
+- Debt structuring and cash waterfall
+- Risk and sensitivity analysis
+- Investment memorandum writing
 
-1. Collection and restatement of financial statements.
-2. Calculation of key financial ratios.
-3. Analysis of profitability, liquidity and leverage.
-4. Cash flow and Free Cash Flow analysis.
-5. Estimation of the WACC.
-6. DCF valuation of the company.
-7. Sensitivity analysis on key assumptions.
-8. Conclusions and recommendations.
+## Data Policy
 
-## 4. Tools
+Each project clearly separates three types of information:
 
-- Microsoft Excel
-- Financial Modeling
-- Financial Statement Analysis
-- Valuation Techniques
+- *Public data:* sourced and referenced.
+- *Assumptions:* stated explicitly.
+- *Simulations:* clearly labelled as simulated.
 
-## 5. Expected Deliverables
+## Status
 
-- Financial analysis report.
-- Excel financial model.
-- Financial ratio dashboard.
-- Cash flow analysis.
-- Company valuation model.
-
-## 6. Project Status
-
-**Status:** In Progress
-
-This project is an educational financial analysis exercise. Data, assumptions and simulated figures will be clearly identified. Real data will be sourced.
+Portfolio under active construction. Projects are added progressively.
